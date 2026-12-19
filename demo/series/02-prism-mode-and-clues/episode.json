@@ -30,25 +30,25 @@
         {
           "kind": "screenshot",
           "text": "Prism 9×9 board with Color Aura and Shape Mold partial clues.",
-          "imageRelPath": "screenshots/01-prism-board.png",
+          "imageRelPath": "screenshots/01-prism-board.webp",
           "alt": "Prism 9×9 board with Color Aura and Shape Mold partial clues."
         },
         {
           "kind": "screenshot",
           "text": "Miniature candidate gems jotted inside an empty Prism socket.",
-          "imageRelPath": "screenshots/02-pencil-notes.png",
+          "imageRelPath": "screenshots/02-pencil-notes.webp",
           "alt": "Miniature candidate gems jotted inside an empty Prism socket."
         },
         {
           "kind": "screenshot",
           "text": "Smart Hint places a logical move and explains the reasoning.",
-          "imageRelPath": "screenshots/03-smart-hint.png",
+          "imageRelPath": "screenshots/03-smart-hint.webp",
           "alt": "Smart Hint places a logical move and explains the reasoning."
         },
         {
           "kind": "screenshot",
           "text": "Gem Paint mode active in the tray while stamping matching sockets.",
-          "imageRelPath": "screenshots/04-gem-paint.png",
+          "imageRelPath": "screenshots/04-gem-paint.webp",
           "alt": "Gem Paint mode active in the tray while stamping matching sockets."
         }
       ],

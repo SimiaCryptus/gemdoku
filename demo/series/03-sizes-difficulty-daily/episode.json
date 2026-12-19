@@ -30,25 +30,25 @@
         {
           "kind": "screenshot",
           "text": "Puzzle Settings modal configured for Grade 3 with custom seed TOPAZ4.",
-          "imageRelPath": "screenshots/01-settings-modal.png",
+          "imageRelPath": "screenshots/01-settings-modal.webp",
           "alt": "Puzzle Settings modal configured for Grade 3 with custom seed TOPAZ4."
         },
         {
           "kind": "screenshot",
           "text": "Breezy 4×4 jewel box for quick warm-ups.",
-          "imageRelPath": "screenshots/02-four-by-four.png",
+          "imageRelPath": "screenshots/02-four-by-four.webp",
           "alt": "Breezy 4×4 jewel box for quick warm-ups."
         },
         {
           "kind": "screenshot",
           "text": "6×6 jewel box with 2×3 sub-boxes and URL-synced settings.",
-          "imageRelPath": "screenshots/03-six-by-six.png",
+          "imageRelPath": "screenshots/03-six-by-six.webp",
           "alt": "6×6 jewel box with 2×3 sub-boxes and URL-synced settings."
         },
         {
           "kind": "screenshot",
           "text": "Today’s deterministic Daily Puzzle ready to solve and compare.",
-          "imageRelPath": "screenshots/04-daily-puzzle.png",
+          "imageRelPath": "screenshots/04-daily-puzzle.webp",
           "alt": "Today’s deterministic Daily Puzzle ready to solve and compare."
         }
       ],

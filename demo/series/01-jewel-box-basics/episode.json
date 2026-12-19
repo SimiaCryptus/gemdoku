@@ -30,25 +30,25 @@
         {
           "kind": "screenshot",
           "text": "Classic 9×9 jewel box with pre-set golden bezel gems.",
-          "imageRelPath": "screenshots/01-opening-board.png",
+          "imageRelPath": "screenshots/01-opening-board.webp",
           "alt": "Classic 9×9 jewel box with pre-set golden bezel gems."
         },
         {
           "kind": "screenshot",
           "text": "Faceted gems socketed into the board via tray click and keyboard.",
-          "imageRelPath": "screenshots/02-gem-placed.png",
+          "imageRelPath": "screenshots/02-gem-placed.webp",
           "alt": "Faceted gems socketed into the board via tray click and keyboard."
         },
         {
           "kind": "screenshot",
           "text": "Optional 1–9 number overlays enabled on both board and tray gems.",
-          "imageRelPath": "screenshots/03-number-overlays.png",
+          "imageRelPath": "screenshots/03-number-overlays.webp",
           "alt": "Optional 1–9 number overlays enabled on both board and tray gems."
         },
         {
           "kind": "screenshot",
           "text": "Crimson conflict highlight when a duplicate gem enters a row.",
-          "imageRelPath": "screenshots/04-conflict-highlight.png",
+          "imageRelPath": "screenshots/04-conflict-highlight.webp",
           "alt": "Crimson conflict highlight when a duplicate gem enters a row."
         }
       ],

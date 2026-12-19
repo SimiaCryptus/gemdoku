@@ -112,7 +112,7 @@
       "data": {
         "slug": "theme-synthwave",
         "narrative": "Gemdoku styled with the vibrant Synthwave theme.",
-        "imageRelPath": "screenshots/01-theme-synthwave.png",
+        "imageRelPath": "screenshots/01-theme-synthwave.webp",
         "index": 1
       },
       "id": 4,
@@ -126,7 +126,7 @@
       "data": {
         "slug": "theme-daylight",
         "narrative": "Gemdoku in crisp Daylight (newGame) light theme.",
-        "imageRelPath": "screenshots/02-theme-daylight.png",
+        "imageRelPath": "screenshots/02-theme-daylight.webp",
         "index": 2
       },
       "id": 5,
@@ -550,7 +550,7 @@
       "data": {
         "slug": "victory-modal",
         "narrative": "Jewel Box Complete victory celebration modal with solve stats.",
-        "imageRelPath": "screenshots/03-victory-modal.png",
+        "imageRelPath": "screenshots/03-victory-modal.webp",
         "index": 3
       },
       "id": 22,
