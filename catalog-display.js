@@ -8,7 +8,7 @@ function makeGemSprite(THREE, shape, base, light, dark) {
   const c = document.createElement('canvas');
   c.width = 160;
   c.height = 160;
-  const ctx = c.getContext('2d');
+  const ctx = c.getContext('2d', { willReadFrequently: true });
   const cx = 80;
   const cy = 80;
   const r = 62;
