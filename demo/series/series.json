@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "projectName": "Gemdoku",
-  "generatedAt": "2026-12-17T13:49:38.596Z",
+  "generatedAt": "2026-12-25T02:47:50.401Z",
   "episodes": [
     {
       "slug": "01-jewel-box-basics",
       "title": "Episode 1 — The Jewel Box & Classic Play",
-      "duration": "61.2s",
-      "durationSec": 61.16,
+      "duration": "67.4s",
+      "durationSec": 67.44,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
@@ -20,8 +20,8 @@
     {
       "slug": "02-prism-mode-and-clues",
       "title": "Episode 2 — Prism Mode, Notes & Smart Hints",
-      "duration": "63.8s",
-      "durationSec": 63.8,
+      "duration": "68.0s",
+      "durationSec": 67.96,
       "provider": "elevenlabs",
       "cueCount": 6,
       "hasVideo": true,
@@ -34,8 +34,8 @@
     {
       "slug": "03-sizes-difficulty-daily",
       "title": "Episode 3 — Board Sizes, Difficulty & Daily Puzzles",
-      "duration": "60.5s",
-      "durationSec": 60.48,
+      "duration": "82.7s",
+      "durationSec": 82.68,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
@@ -48,8 +48,8 @@
     {
       "slug": "04-themes-and-victory",
       "title": "Episode 4 — Themes, Audio & Completing the Jewel Box",
-      "duration": "58.6s",
-      "durationSec": 58.6,
+      "duration": "70.3s",
+      "durationSec": 70.28,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,

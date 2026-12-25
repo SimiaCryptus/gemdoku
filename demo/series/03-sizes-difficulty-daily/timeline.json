@@ -3,8 +3,8 @@
   "slug": "03-sizes-difficulty-daily",
   "title": "Episode 3 — Board Sizes, Difficulty & Daily Puzzles",
   "projectName": "Gemdoku",
-  "generatedAt": "2026-12-17T13:48:35.144Z",
-  "clockOriginEpochMs": 1797515250034,
+  "generatedAt": "2026-12-25T02:46:34.410Z",
+  "clockOriginEpochMs": 1798166705106,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 60480,
-    "rawVideoDurationMs": 59960
+    "durationMs": 82680,
+    "rawVideoDurationMs": 82160
   },
   "segments": {
     "introSplash": {
-      "startMs": 4,
-      "endMs": 2520,
-      "durationMs": 2516,
+      "startMs": 3,
+      "endMs": 2485,
+      "durationMs": 2482,
       "label": "Sizes, Difficulty & Daily Puzzles"
     },
     "gameplay": {
-      "startMs": 2520,
-      "endMs": 56055,
-      "durationMs": 53535,
+      "startMs": 2485,
+      "endMs": 78203,
+      "durationMs": 75718,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 56055,
-      "endMs": 59920,
-      "durationMs": 3865,
+      "startMs": 78203,
+      "endMs": 82262,
+      "durationMs": 4059,
       "label": "Explore Gemdoku"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 3: Settings modal, 4×4 and 6×6 tiers, custom seeds, Daily puzzle & Help",
         "status": "passed",
         "startMs": 0,
-        "endMs": 59921,
-        "durationMs": 60002
+        "endMs": 82263,
+        "durationMs": 82321
       }
     ]
   },
@@ -49,17 +49,17 @@
     {
       "kind": "splash_intro",
       "label": "Sizes, Difficulty & Daily Puzzles",
-      "startMs": 4,
-      "endMs": 2520,
+      "startMs": 3,
+      "endMs": 2485,
       "box": {
-        "x": 166.1,
-        "y": 311,
-        "width": 1107.8,
-        "height": 404.3,
-        "normX": 0.1154,
-        "normY": 0.311,
-        "normWidth": 0.7693,
-        "normHeight": 0.4043
+        "x": 165.1,
+        "y": 308.5,
+        "width": 1109.7,
+        "height": 405,
+        "normX": 0.1147,
+        "normY": 0.3085,
+        "normWidth": 0.7706,
+        "normHeight": 0.405
       },
       "data": {
         "badge": "Episode 3",
@@ -74,13 +74,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2516
+      "durationMs": 2482
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2719,
-      "endMs": 10319,
+      "startMs": 3436,
+      "endMs": 11036,
       "durationMs": 7600,
       "data": {
         "cueIndex": 1,
@@ -93,8 +93,8 @@
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 10778,
-      "endMs": 22218,
+      "startMs": 11492,
+      "endMs": 22932,
       "durationMs": 11440,
       "data": {
         "cueIndex": 2,
@@ -107,8 +107,8 @@
     {
       "kind": "click",
       "label": "btn-settings",
-      "startMs": 11456,
-      "endMs": 11886,
+      "startMs": 12841,
+      "endMs": 13376,
       "point": {
         "x": 1331.8,
         "y": 24,
@@ -134,16 +134,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 10779
+        "glideStartMs": 11492
       },
       "id": 4,
-      "durationMs": 430
+      "durationMs": 535
     },
     {
       "kind": "select",
       "label": "cfg-difficulty",
-      "startMs": 11896,
-      "endMs": 13648,
+      "startMs": 13386,
+      "endMs": 17382,
       "point": {
         "x": 720,
         "y": 430.5,
@@ -169,13 +169,13 @@
         "value": "grade-3"
       },
       "id": 5,
-      "durationMs": 1752
+      "durationMs": 3996
     },
     {
       "kind": "select",
       "label": "cfg-size",
-      "startMs": 13648,
-      "endMs": 15404,
+      "startMs": 17382,
+      "endMs": 21219,
       "point": {
         "x": 720,
         "y": 501.5,
@@ -195,19 +195,19 @@
       "target": {
         "tag": "select",
         "id": "cfg-size",
-        "text": "Auto (follows difficulty) 4×4 (4 Gems) 6×6 (6 Gems) 9×9 (9 Gems)"
+        "text": "Auto (follows difficulty) Easy — 2×2×2×2 (4×4, 4 Gems) Medium — 6×6 (6 Gems) Nor"
       },
       "data": {
         "value": "auto"
       },
       "id": 6,
-      "durationMs": 1756
+      "durationMs": 3837
     },
     {
       "kind": "click",
       "label": "cfg-seed",
-      "startMs": 16844,
-      "endMs": 17147,
+      "startMs": 25397,
+      "endMs": 26141,
       "point": {
         "x": 671,
         "y": 571.5,
@@ -230,16 +230,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 15423
+        "glideStartMs": 21232
       },
       "id": 7,
-      "durationMs": 303
+      "durationMs": 744
     },
     {
       "kind": "type",
       "label": "cfg-seed",
-      "startMs": 17147,
-      "endMs": 17687,
+      "startMs": 26141,
+      "endMs": 27262,
       "point": {
         "x": 671,
         "y": 571.5,
@@ -264,13 +264,13 @@
         "text": "TOPAZ4"
       },
       "id": 8,
-      "durationMs": 540
+      "durationMs": 1121
     },
     {
       "kind": "screenshot",
       "label": "settings-modal",
-      "startMs": 22687,
-      "endMs": 23002,
+      "startMs": 27676,
+      "endMs": 29963,
       "data": {
         "slug": "settings-modal",
         "narrative": "Puzzle Settings modal configured for Grade 3 with custom seed TOPAZ4.",
@@ -278,13 +278,13 @@
         "index": 1
       },
       "id": 9,
-      "durationMs": 315
+      "durationMs": 2287
     },
     {
       "kind": "click",
       "label": "btn-apply-settings",
-      "startMs": 24337,
-      "endMs": 24858,
+      "startMs": 33467,
+      "endMs": 35184,
       "point": {
         "x": 861.2,
         "y": 727.5,
@@ -309,16 +309,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 23002
+        "glideStartMs": 29963
       },
       "id": 10,
-      "durationMs": 521
+      "durationMs": 1717
     },
     {
       "kind": "screenshot",
       "label": "four-by-four",
-      "startMs": 24878,
-      "endMs": 25004,
+      "startMs": 35202,
+      "endMs": 36232,
       "data": {
         "slug": "four-by-four",
         "narrative": "Breezy 4×4 jewel box for quick warm-ups.",
@@ -326,13 +326,13 @@
         "index": 2
       },
       "id": 11,
-      "durationMs": 126
+      "durationMs": 1030
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 25004,
-      "endMs": 34844,
+      "startMs": 36232,
+      "endMs": 46072,
       "durationMs": 9840,
       "data": {
         "cueIndex": 3,
@@ -345,8 +345,8 @@
     {
       "kind": "click",
       "label": "btn-settings",
-      "startMs": 25655,
-      "endMs": 26063,
+      "startMs": 37459,
+      "endMs": 38004,
       "point": {
         "x": 1331.8,
         "y": 24,
@@ -372,16 +372,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 25004
+        "glideStartMs": 36232
       },
       "id": 13,
-      "durationMs": 408
+      "durationMs": 545
     },
     {
       "kind": "select",
       "label": "cfg-difficulty",
-      "startMs": 26070,
-      "endMs": 27853,
+      "startMs": 38012,
+      "endMs": 41530,
       "point": {
         "x": 720,
         "y": 430.5,
@@ -407,13 +407,13 @@
         "value": "grade-6"
       },
       "id": 14,
-      "durationMs": 1783
+      "durationMs": 3518
     },
     {
       "kind": "select",
       "label": "cfg-size",
-      "startMs": 27853,
-      "endMs": 29658,
+      "startMs": 41530,
+      "endMs": 44951,
       "point": {
         "x": 720,
         "y": 501.5,
@@ -433,19 +433,19 @@
       "target": {
         "tag": "select",
         "id": "cfg-size",
-        "text": "Auto (follows difficulty) 4×4 (4 Gems) 6×6 (6 Gems) 9×9 (9 Gems)"
+        "text": "Auto (follows difficulty) Easy — 2×2×2×2 (4×4, 4 Gems) Medium — 6×6 (6 Gems) Nor"
       },
       "data": {
         "value": "6"
       },
       "id": 15,
-      "durationMs": 1805
+      "durationMs": 3421
     },
     {
       "kind": "click",
       "label": "cfg-seed",
-      "startMs": 31070,
-      "endMs": 31377,
+      "startMs": 47974,
+      "endMs": 48373,
       "point": {
         "x": 671,
         "y": 571.5,
@@ -468,16 +468,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 29680
+        "glideStartMs": 44965
       },
       "id": 16,
-      "durationMs": 307
+      "durationMs": 399
     },
     {
       "kind": "type",
       "label": "cfg-seed",
-      "startMs": 31377,
-      "endMs": 31909,
+      "startMs": 48373,
+      "endMs": 48895,
       "point": {
         "x": 671,
         "y": 571.5,
@@ -502,13 +502,13 @@
         "text": "EMRLD6"
       },
       "id": 17,
-      "durationMs": 532
+      "durationMs": 522
     },
     {
       "kind": "click",
       "label": "btn-apply-settings",
-      "startMs": 33365,
-      "endMs": 33909,
+      "startMs": 51784,
+      "endMs": 53143,
       "point": {
         "x": 861.2,
         "y": 727.5,
@@ -533,16 +533,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 31909
+        "glideStartMs": 48895
       },
       "id": 18,
-      "durationMs": 544
+      "durationMs": 1359
     },
     {
       "kind": "screenshot",
       "label": "six-by-six",
-      "startMs": 35328,
-      "endMs": 35451,
+      "startMs": 53619,
+      "endMs": 54464,
       "data": {
         "slug": "six-by-six",
         "narrative": "6×6 jewel box with 2×3 sub-boxes and URL-synced settings.",
@@ -550,13 +550,13 @@
         "index": 3
       },
       "id": 19,
-      "durationMs": 123
+      "durationMs": 845
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 35451,
-      "endMs": 44651,
+      "startMs": 54464,
+      "endMs": 63664,
       "durationMs": 9200,
       "data": {
         "cueIndex": 4,
@@ -569,8 +569,8 @@
     {
       "kind": "click",
       "label": "btn-daily",
-      "startMs": 36101,
-      "endMs": 36520,
+      "startMs": 55702,
+      "endMs": 56240,
       "point": {
         "x": 1231.5,
         "y": 24,
@@ -595,16 +595,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 35451
+        "glideStartMs": 54464
       },
       "id": 21,
-      "durationMs": 419
+      "durationMs": 538
     },
     {
       "kind": "screenshot",
       "label": "daily-puzzle",
-      "startMs": 45124,
-      "endMs": 45237,
+      "startMs": 64130,
+      "endMs": 65037,
       "data": {
         "slug": "daily-puzzle",
         "narrative": "Today’s deterministic Daily Puzzle ready to solve and compare.",
@@ -612,13 +612,13 @@
         "index": 4
       },
       "id": 22,
-      "durationMs": 113
+      "durationMs": 907
     },
     {
       "kind": "click",
       "label": "btn-help",
-      "startMs": 45903,
-      "endMs": 46322,
+      "startMs": 66338,
+      "endMs": 66802,
       "point": {
         "x": 1412,
         "y": 24,
@@ -644,29 +644,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 45237
+        "glideStartMs": 65037
       },
       "id": 23,
-      "durationMs": 419
+      "durationMs": 464
     },
     {
       "kind": "click",
       "label": "Got it",
-      "startMs": 48253,
-      "endMs": 48774,
+      "startMs": 70286,
+      "endMs": 70932,
       "point": {
         "x": 885.7,
-        "y": 726.7,
+        "y": 765.8,
         "normX": 0.6151,
-        "normY": 0.7267
+        "normY": 0.7658
       },
       "box": {
         "x": 850.5,
-        "y": 709.7,
+        "y": 748.8,
         "width": 70.5,
         "height": 34,
         "normX": 0.5906,
-        "normY": 0.7097,
+        "normY": 0.7488,
         "normWidth": 0.049,
         "normHeight": 0.034
       },
@@ -677,16 +677,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 46838
+        "glideStartMs": 67314
       },
       "id": 24,
-      "durationMs": 521
+      "durationMs": 646
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 48787,
-      "endMs": 55587,
+      "startMs": 70940,
+      "endMs": 77740,
       "durationMs": 6800,
       "data": {
         "cueIndex": 5,
@@ -699,17 +699,17 @@
     {
       "kind": "splash_outro",
       "label": "Explore Gemdoku",
-      "startMs": 56055,
-      "endMs": 59920,
+      "startMs": 78203,
+      "endMs": 82262,
       "box": {
-        "x": 168.4,
-        "y": 276.8,
-        "width": 1103.2,
-        "height": 482.4,
-        "normX": 0.1169,
-        "normY": 0.2768,
-        "normWidth": 0.7661,
-        "normHeight": 0.4824
+        "x": 167.2,
+        "y": 273.7,
+        "width": 1105.6,
+        "height": 483.4,
+        "normX": 0.1161,
+        "normY": 0.2737,
+        "normWidth": 0.7678,
+        "normHeight": 0.4834
       },
       "data": {
         "heading": "Explore Gemdoku",
@@ -717,18 +717,18 @@
         "installCmd": "python3 -m http.server 8766",
         "theme": "newGame",
         "qrBox": {
-          "x": 948.5,
-          "y": 378.6,
-          "width": 252.2,
-          "height": 278.8,
-          "normX": 0.6587,
-          "normY": 0.3786,
-          "normWidth": 0.1751,
-          "normHeight": 0.2788
+          "x": 949,
+          "y": 375.8,
+          "width": 252.7,
+          "height": 279.4,
+          "normX": 0.659,
+          "normY": 0.3758,
+          "normWidth": 0.1755,
+          "normHeight": 0.2794
         }
       },
       "id": 26,
-      "durationMs": 3865
+      "durationMs": 4059
     }
   ]
 }
