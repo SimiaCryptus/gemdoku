@@ -1419,4 +1419,89 @@ window.__gemdoku = Object.freeze({
   },
 });
 
+// Standardized read-only playtest observation adapter (visible state only; no solution leak)
+window.__cognotikPlaytest = Object.freeze({
+  version: 1,
+  gameId: 'gemdoku',
+  getConfig() {
+    const diffId = state.difficulty || 'grade-10';
+    const preset = DIFFICULTY_PRESETS[diffId] || DIFFICULTY_PRESETS['grade-10'];
+    const cfg = BOARD_CONFIGS[state.size] || BOARD_CONFIGS[9];
+    const params = new URLSearchParams();
+    if (diffId && diffId !== 'grade-10') params.set('difficulty', diffId);
+    if (state.mode && state.mode !== 'classic') params.set('mode', state.mode);
+    if (state.sizeChoice && state.sizeChoice !== 'auto') params.set('size', state.sizeChoice);
+    if (state.seed) params.set('seed', state.seed);
+    const qs = params.toString();
+    return {
+      difficultyId: diffId,
+      levelOrMode: `${state.size}x${state.size}-${resolveEffectiveMode()}`,
+      seed: state.seed || undefined,
+      params: {
+        size: state.size,
+        boxRows: cfg.boxRows,
+        boxCols: cfg.boxCols,
+        targetClues: preset.clues[state.size],
+        prismPartialRatio: preset.prismPartialRatio,
+      },
+      shareUrl: qs ? `../../index.html?${qs}` : '../../index.html',
+    };
+  },
+  getPhase() {
+    if (state.solved) return 'won';
+    if (!modalSettings.hidden || !modalHelp.hidden) return 'paused';
+    return 'playing';
+  },
+  getMetrics() {
+    const givens = state.puzzle ? state.puzzle.givens : [];
+    let emptyAtStart = 0;
+    let filledByPlayer = 0;
+    for (let i = 0; i < state.grid.length; i += 1) {
+      if (givens[i] < 0) {
+        emptyAtStart += 1;
+        if (state.grid[i] >= 0 && !state.conflicts.has(i)) filledByPlayer += 1;
+      }
+    }
+    const progress =
+      state.solved ? 1 : emptyAtStart > 0 ? Math.max(0, Math.min(1, filledByPlayer / emptyAtStart)) : 0;
+    const score = state.solved
+      ? Math.max(50, state.size * 100 - state.hintsUsed * 25 - state.conflicts.size * 10)
+      : Math.round(progress * state.size * 60);
+    return {
+      score,
+      elapsedMs: Math.round((state.elapsedSec ?? 0) * 1000),
+      moves: state.undoStack.length,
+      progress,
+      mistakes: state.conflicts.size,
+      custom: {
+        size: state.size,
+        emptyAtStart,
+        filledByPlayer,
+        hintsUsed: state.hintsUsed,
+      },
+    };
+  },
+  getVisibleState() {
+    const cfg = BOARD_CONFIGS[state.size] || BOARD_CONFIGS[9];
+    const cellPositions = [];
+    for (let i = 0; i < state.grid.length; i += 1) {
+      cellPositions.push(board3d ? board3d.getCellScreenPos(i) : { x: 0, y: 0 });
+    }
+    return {
+      size: state.size,
+      boxRows: cfg.boxRows,
+      boxCols: cfg.boxCols,
+      mode: resolveEffectiveMode(),
+      grid: state.grid.slice(),
+      givens: state.puzzle ? state.puzzle.givens.slice() : [],
+      partialClues:
+        state.puzzle && state.puzzle.partialClues ? state.puzzle.partialClues.slice() : null,
+      conflicts: Array.from(state.conflicts),
+      selectedCell: state.selectedCell,
+      popoutOpen: !cellPopoutEl.hidden,
+      cellPositions,
+    };
+  },
+});
+
 boot();
